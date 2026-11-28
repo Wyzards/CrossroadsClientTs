@@ -6,7 +6,7 @@ export declare enum ApplicationStatus {
     REJECTED = "rejected",
     WITHDRAWN = "withdrawn"
 }
-export type ApplicationRelationship = "owner" | "staff";
+export type ApplicationRelationship = "owner" | "staff" | "suggester";
 export type AcceptRoute = "watchlist" | "vetting" | "hunt";
 export type ReviewDecision = "accept_watchlist" | "accept_vetting" | "accept_hunt" | "reject_resubmit" | "reject_final";
 /** The listing an applicant is building. Field names match the project's; accepting is a copy. */
